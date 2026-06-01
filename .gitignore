@@ -1,0 +1,23 @@
+# Raw datasets (too large to commit)
+rarePlanes/
+xViewSet/
+
+# Model checkpoints (large binary files)
+checkpoints/
+
+# Preprocessed inference cache
+results/eval_partial_results.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Editor
+.cursor/
+*.swp
